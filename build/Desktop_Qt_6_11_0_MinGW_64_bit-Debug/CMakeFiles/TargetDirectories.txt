@@ -1,0 +1,9 @@
+C:/Users/yaros/OneDrive/Belgeler/ArmPCClub/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/ArmPCClub.dir
+C:/Users/yaros/OneDrive/Belgeler/ArmPCClub/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/yaros/OneDrive/Belgeler/ArmPCClub/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/yaros/OneDrive/Belgeler/ArmPCClub/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+C:/Users/yaros/OneDrive/Belgeler/ArmPCClub/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/install.dir
+C:/Users/yaros/OneDrive/Belgeler/ArmPCClub/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+C:/Users/yaros/OneDrive/Belgeler/ArmPCClub/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+C:/Users/yaros/OneDrive/Belgeler/ArmPCClub/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/ArmPCClub_autogen_timestamp_deps.dir
+C:/Users/yaros/OneDrive/Belgeler/ArmPCClub/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/ArmPCClub_autogen.dir
